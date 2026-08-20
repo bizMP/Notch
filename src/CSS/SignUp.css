@@ -1,0 +1,130 @@
+* {
+    font-family: "Inter", sans-serif;
+    font-optical-sizing: auto;
+    font-weight: 400;
+    font-style: normal;
+}
+
+.signUpWrapper {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    min-height: 100vh;
+}
+
+.signUpWrapper img {
+    width: 100px;
+    height: 100px;
+}
+
+.signUpWrapper h1 {
+    font-weight: 700;
+    color: #38b6ff;
+}
+
+.signUpWrapper form {
+    display: flex;
+    flex-direction: column;
+    box-shadow: 0px 0px 10px 5px #38b6ff;
+    padding: 20px;
+    border-radius: 20px;
+    width: 70%;
+}
+
+.signUpWrapper form input {
+    margin: 0px 0px 10px 0px;
+    padding: 15px 20px;
+    border-radius: 20px;
+    border: 1px solid #38b6ff;
+    background-color: white;
+    font-size: 15px;
+    color: black;
+
+    /* sweep setup */
+    background-image: linear-gradient(to right, #38b6ff 50%, white 50%);
+    background-size: 200% 100%;
+    background-position: right bottom;
+    transition: background-position 0.4s ease, color 0.4s ease;
+}
+
+.signUpWrapper form input::placeholder {
+    color: #38b6ff;
+}
+
+.signUpWrapper input:focus {
+    outline: none;
+    background-position: left bottom;
+    color: white;
+}
+
+.signUpWrapper form button {
+    margin: 20px 0px 0px 0px;
+    padding: 15px 20px;
+    border-radius: 20px;
+    border: none;
+    background-color: #38b6ff;
+    color: white;
+    font-size: 15px;
+}
+
+.signUpWrapper form .loading-button {
+    background-color: white;
+    color: #38b6ff;
+    border: 1px solid #38b6ff;
+}
+
+.signUpWrapper .logInTxt {
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    align-items: center;
+    width: 80%;
+    margin: 30px 0px;
+}
+
+.signUpWrapper .link-span {
+    height: 1px;
+    background-color: #38b6ff;
+    margin: 10px 10px;
+    flex: 1; 
+    position: relative; 
+}
+
+.signUpWrapper .logInTxt p {
+    white-space: nowrap; 
+    flex-shrink: 0;     
+    margin: 0;
+    color: #38b6ff;
+    font-size: 15px;
+}
+
+.signUpWrapper .link-span::before {
+    content: '';
+    position: absolute;
+    top: 50%;
+    width: 6px;
+    height: 6px;
+    background-color: #38b6ff;
+    transform: translateY(-50%) rotate(45deg);
+}
+
+.signUpWrapper .link-span:first-child::before {
+    left: 0;
+}
+
+.signUpWrapper .link-span:last-child::before {
+    right: 0;
+}
+
+.signUpWrapper a {
+    color: #38b6ff;
+    text-decoration: none;
+}
+
+.signUpWrapper .logInLink .link-underline {
+    display: block;
+    height: 2px;
+    margin-top: 5px;
+    background-color: #38b6ff;
+}

@@ -1,0 +1,41 @@
+* {
+    font-family: "Inter", sans-serif;
+    font-optical-sizing: auto;
+    font-weight: 400;
+    font-style: normal;
+}
+
+.workoutTemplatesWrapper {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    width: 100%;
+    padding-bottom: 90px;
+}
+
+.workoutTemplatesWrapper .workoutTemplates {
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+}
+
+.workoutTemplatesWrapper .workoutTemplates .sectionTitle {
+    align-self: flex-start;
+    padding: 0 20px;
+    margin-top: 0px;
+    font-weight: 700;
+}
+
+.workoutTemplatesWrapper .createWorkoutTemplateBtn {
+    border: none;
+    background-color: #38b6ff;
+    color: white;
+    padding: 15px 0;
+    margin-top: 30px;
+    border-radius: 20px;
+    width: 90%;
+    font-size: 15px;
+}

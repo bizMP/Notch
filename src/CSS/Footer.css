@@ -1,0 +1,28 @@
+* {
+    font-family: "Inter", sans-serif;
+    font-optical-sizing: auto;
+    font-weight: 400;
+    font-style: normal;
+}
+
+.footerWrapper {
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    width: 90%;
+    background-color: #38b6ff;
+    position: fixed;
+    bottom: 10px;
+    padding: 10px 0 10px 0;
+    border-radius: 20px;
+}
+
+.footerWrapper .footerLink {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border: none;
+    background-color: #38b6ff;
+    color: white;
+    padding: 10px 0 10px 0;
+}

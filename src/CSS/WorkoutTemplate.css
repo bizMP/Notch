@@ -1,0 +1,64 @@
+* {
+    font-family: "Inter", sans-serif;
+    font-optical-sizing: auto;
+    font-weight: 400;
+    font-style: normal;
+}
+
+.workoutTemplateWrapper {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    width: 90%;
+}
+
+.workoutTemplateWrapper .workoutTemplate {
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: center;
+    width: 90%;
+    padding: 5px 20px;
+    border-radius: 20px 20px 0px 0px;
+    box-shadow: 0px 0px 10px 5px #38b6ff;
+}
+
+.workoutTemplateWrapper .workoutTemplate h1 {
+    font-weight: 700;
+}
+
+
+.workoutTemplateWrapper .workoutTemplateInfo {
+    background-color: #38b6ff;
+    color: white;
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: space-around;
+    padding: 20px 0;
+    border-radius: 0 0 20px 20px;
+}
+
+.workoutTemplateWrapper .workoutTemplateInfo table {
+    border-collapse: collapse;
+}
+
+.workoutTemplateWrapper .workoutTemplateInfo table td, th {
+    border-right: 2px solid white;
+    padding: 10px 10px;
+}
+
+.workoutTemplateWrapper .workoutTemplateInfo table th {
+    border-bottom: 2px solid white;
+    font-weight: 700;
+}
+
+.workoutTemplateWrapper .workoutTemplateInfo table .left-align {
+    text-align: left;
+}
+
+.workoutTemplateWrapper .workoutTemplateInfo table .center-align {
+    text-align: center;
+}

@@ -1,0 +1,181 @@
+* {
+    font-family: "Inter", sans-serif;
+    font-optical-sizing: auto;
+    font-weight: 400;
+    font-style: normal;
+}
+
+.settingsWrapper {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    padding-bottom: 90px;
+}
+
+.settingsWrapper .sectionTitle {
+    font-weight: 700;
+    align-self: flex-start;
+    margin-left: 20px;
+}
+
+.settingsWrapper .margin-top-decrease {
+    margin-top: 0px;
+}
+
+.settingsWrapper .profileSettings {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    box-shadow: 0px 0px 10px 5px #38b6ff;
+    width: 90%;
+    border-radius: 20px;
+    padding: 30px 0px;
+    margin-bottom: 20px;
+}
+
+.settingsWrapper .profileSettings .profileImage {
+    height: 100px;
+    width: 100px;
+    position: relative;
+    margin-bottom: 30px;
+}
+
+.settingsWrapper .profileSettings .profileImage img {
+    box-shadow: 0px 0px 10px 5px #38b6ff;
+    border-radius: 100%;
+    height: 100px;
+    width: 100px;
+    display: block;
+}
+
+.settingsWrapper .profileSettings .profileImage .iconWrapper {
+    position: absolute;
+    bottom: 5px;
+    right: 5px;
+    background-color: #38b6ff;
+    color: white;
+    border-radius: 100%;
+    height: 20px;
+    width: 20px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.settingsWrapper .profileSettings form {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    width: 100%;
+}
+
+.settingsWrapper .profileSettings form input {
+    margin: 0px 0px 10px 0px;
+    padding: 15px 20px;
+    border-radius: 20px;
+    border: 1px solid #38b6ff;
+    background-color: white;
+    font-size: 15px;
+    color: black;
+    width: 70%;
+
+    /* sweep setup */
+    background-image: linear-gradient(to right, #38b6ff 50%, white 50%);
+    background-size: 200% 100%;
+    background-position: right bottom;
+    transition: background-position 0.4s ease, color 0.4s ease;
+}
+
+.settingsWrapper .profileSettings form input::placeholder {
+    color: #38b6ff;
+}
+
+.settingsWrapper .profileSettings form input:focus {
+    outline: none;
+    background-position: left bottom;
+    color: white;
+}
+
+.settingsWrapper .profileSettings form button {
+    margin: 20px 0px 0px 0px;
+    padding: 15px 20px;
+    border-radius: 20px;
+    border: none;
+    background-color: #38b6ff;
+    color: white;
+    font-size: 15px;
+    width: 81%;
+}
+
+.settingsWrapper .profileSettings form .loading-button {
+    background-color: white;
+    color: #38b6ff;
+    border: 1px solid #38b6ff;
+}
+
+.settingsWrapper .metricSystem {
+    background-color: #38b6ff;
+    width: 90%;
+    padding: 20px 0;
+    border-radius: 50px;
+    display: flex;
+    flex-direction: row;
+    justify-content: space-evenly;
+    align-items: center;
+    margin-bottom: 20px;
+}
+
+.settingsWrapper .metricSystem button {
+    border: none;
+    background-color: white;
+    border-radius: 25px;
+    padding: 10px 40px;
+    font-size: 25px;
+}
+
+.settingsWrapper .buyMeCoffee {
+    box-shadow: 0px 0px 10px 5px #38b6ff;
+    width: 80%;
+    border-radius: 20px;
+    padding: 5px 20px 20px 20px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: left;
+}
+
+.settingsWrapper .buyMeCoffee p {
+    font-size: 15px;
+    font-weight: 700;
+}
+
+.settingsWrapper .buyMeCoffee button {
+    border: none;
+    background-color: #38b6ff;
+    color: white;
+    padding: 15px 0px;
+    font-size: 15px;
+    border-radius: 20px;
+}
+
+.settingsWrapper .logOut {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-top: 30px;
+    width: 100%;
+}
+
+.settingsWrapper .logOut button {
+    border: 2px solid red;
+    color: red;
+    background-color: none;
+    width: 90%;
+    padding: 15px 0;
+    border-radius: 20px;
+    font-size: 15px;
+    font-weight: 700;
+}

@@ -1,0 +1,29 @@
+* {
+    font-family: "Inter", sans-serif;
+    font-optical-sizing: auto;
+    font-weight: 400;
+    font-style: normal;
+}
+
+.weeklyCalendarWrapper {
+    display: flex;
+    justify-content: space-around;
+    width: 85%;
+    background-color: #38b6ff80;
+    padding: 10px;
+    border-radius: 20px;
+}
+
+.weeklyCalendarWrapper .weekDay {
+    border: none;
+    background-color: white;
+    height: 40px;
+    width: 40px;
+    border-radius: 100%;
+    font-weight: 700;
+}
+
+.weeklyCalendarWrapper .today {
+    background-color: #38b6ff;
+    color: white;
+}

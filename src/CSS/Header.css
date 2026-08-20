@@ -1,0 +1,59 @@
+* {
+    font-family: "Inter", sans-serif;
+    font-optical-sizing: auto;
+    font-weight: 400;
+    font-style: normal;
+}
+
+.headerWrapper {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    width: 90%;
+    height: max-content;
+    padding: 20px;
+    margin-bottom: 20px;
+}
+
+.headerWrapper .userProfile {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 15px;
+}
+
+.headerWrapper .userProfile .userGreeting {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    height: 50px;
+}
+
+.headerWrapper .userProfile .userGreeting p {
+    margin: 0;
+    padding: 0;
+}
+
+.headerWrapper .userProfile .userGreeting .greeting {
+    color: #00000080;
+    font-size: smaller;
+}
+
+.headerWrapper .userProfile .userGreeting .username {
+    font-weight: 700;
+}
+
+.headerWrapper img {
+    width: 60px;
+    height: 60px;
+    box-shadow: 0px 0px 10px 5px #38b6ff;
+    border-radius: 100%;
+}
+
+.headerWrapper button {
+    background-color: #38b6ff;
+    border: none;
+    padding: 10px 20px;
+    border-radius: 20px;
+    color: white;
+}
