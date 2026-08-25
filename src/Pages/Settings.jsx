@@ -30,7 +30,7 @@ function Settings() {
             <h2 className="sectionTitle">Metric System</h2>
 
             <div className="metricSystem">
-                <button type="button">KG</button>
+                <button type="button" className="buttonActive">KG</button>
                 <button type="button">LBS</button>
             </div>
 

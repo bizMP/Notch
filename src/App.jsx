@@ -9,7 +9,26 @@ import WorkoutTemplates from './Pages/WorkoutTemplates.jsx';
 import Statistics from './Pages/Statistics.jsx';
 import Settings from './Pages/Settings.jsx';
 
+//Components Imports
+import SplashScreen from './Components/SplashScreen.jsx';
+
+//React Imports
+import { useState, useEffect } from 'react';
+
 function App() {
+
+  //Splash Screen Functionality
+  const [showSplash, setShowSplash] = useState(true);
+
+    useEffect(() => {
+        const timer = setTimeout(() => setShowSplash(false), 1300); // total splash duration
+        return () => clearTimeout(timer);
+    }, []);
+
+    if (showSplash) {
+        return <SplashScreen />;
+    }
+
   return (
     <BrowserRouter>
       <Routes>

@@ -5,26 +5,26 @@ import { HouseIcon, ClipboardTextIcon, ChartLineUpIcon, UserCircleGearIcon } fro
 import '../CSS/Footer.css';
 
 //Router Link
-import { Link } from 'react-router-dom';
+import { NavLink } from 'react-router-dom';
 
 function Footer() {
     return (
         <div className="footerWrapper">
-            <Link to="/dashboard" className="footerLink">
-                <HouseIcon size={30}/>
-            </Link>
+            <NavLink to="/dashboard" className={({ isActive }) => `footerLink ${isActive ? 'footerLinkActive' : ''}`}>
+                <HouseIcon size={30} />
+            </NavLink>
 
-            <Link to="/workoutTemplates" className="footerLink">
+            <NavLink to="/workoutTemplates" className={({ isActive }) => `footerLink ${isActive ? 'footerLinkActive' : ''}`}>
                 <ClipboardTextIcon size={30}/>
-            </Link>
+            </NavLink>
 
-            <Link to="/statistics" className="footerLink">
+            <NavLink to="/statistics" className={({ isActive }) => `footerLink ${isActive ? 'footerLinkActive' : ''}`}>
                 <ChartLineUpIcon size={30}/>
-            </Link>
+            </NavLink>
 
-            <Link to="/settings" className="footerLink">
+            <NavLink to="/settings" className={({ isActive }) => `footerLink ${isActive ? 'footerLinkActive' : ''}`}>
                 <UserCircleGearIcon size={30}/>
-            </Link>
+            </NavLink>
         </div>
     );
 }

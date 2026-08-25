@@ -130,10 +130,16 @@
 
 .settingsWrapper .metricSystem button {
     border: none;
-    background-color: white;
+    background-color: #38b6ff;
     border-radius: 25px;
     padding: 10px 40px;
     font-size: 25px;
+    color: white;
+}
+
+.settingsWrapper .metricSystem .buttonActive {
+    background-color: white;
+    color: #38b6ff;
 }
 
 .settingsWrapper .buyMeCoffee {
