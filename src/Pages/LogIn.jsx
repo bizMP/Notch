@@ -5,9 +5,46 @@ import logo from '../Assets/notchLogo.png';
 import '../CSS/LogIn.css';
 
 //Router Link
-import { Link } from 'react-router-dom';
+import { Link, useNavigate } from 'react-router-dom';
+
+//Supabase Client
+import { supabase } from "../SupabaseClient.js";
+
+//React Imports
+import { useState } from 'react';
 
 function LogIn() {
+
+    const navigate = useNavigate();
+
+    const [email, setEmail] = useState("");
+    const [password, setPassword] = useState("");
+
+    const [error, setError] = useState(null);
+
+    const [loading, setLoading] = useState(false);
+
+    async function handleLogIn(event) {
+        event.preventDefault();
+        setError(null);
+
+        setLoading(true);
+
+        const { data, error: logInError } = await supabase.auth.signInWithPassword({
+            email: email,
+            password: password
+        })
+
+        setLoading(false)
+
+        if (logInError) {
+            setError(logInError.message);
+            return;
+        }
+
+        navigate("/dashboard");
+    }
+
     return (
         <div className="logInWrapper">
             {/* Notch Logo */}
@@ -15,14 +52,18 @@ function LogIn() {
 
             <h1>Welcome Back!</h1>
 
-            {/* Log In Form */}
-            <form>
-                <input type="text" placeholder="Email" />
-                <input type="password" placeholder="Password" />
+            <div className={error ? "errorBoxVisible" : "errorBoxHidden"}>
+                <p>{error}</p>
+            </div>
 
-                <button type="submit">Log In</button>
-                {/* Temporary dev link */}
-                <Link to="/dashboard">Dev: Go to Dashboard</Link>
+            {/* Log In Form */}
+            <form onSubmit={handleLogIn}>
+                <input type="text" placeholder="Email" onChange={(event) => setEmail(event.target.value)} value={email} />
+                <input type="password" placeholder="Password" onChange={(event) => setPassword(event.target.value)} value={password} />
+
+                <button type="submit" disabled={loading} className={loading ? "submitButtonDisabled" : "submitButtonEnabled"}>
+                    {loading ? "Logging You In" : "Log In"}
+                </button>
             </form>
 
             {/* Sign Up Link */}

@@ -13,8 +13,6 @@ import { ArrowRightIcon } from '@phosphor-icons/react';
 //CSS
 import '../CSS/Dashboard.css';
 
-import { supabase } from "../SupabaseClient.js";
-
 function Dashboard() {
 
     return (
